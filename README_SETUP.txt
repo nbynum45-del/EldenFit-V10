@@ -1,0 +1,1 @@
+Upload these files to your GitHub repo root, enable GitHub Pages, open the Pages URL in Safari, then Share → Add to Home Screen.
